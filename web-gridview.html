@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile accessory - Brand</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div class="container header-row">
+            <a href="web-main.html" class="logo">
+                <div style="background: #0d6efd; color: white; padding: 4px 8px; border-radius: 6px;">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                Brand
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <select>
+                    <option>All category</option>
+                    <option>Electronics</option>
+                    <option>Clothes</option>
+                </select>
+                <button>Search</button>
+            </div>
+
+            <div class="header-icons">
+                <div class="icon-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Message</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Orders</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>My cart</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#"><i class="fa-solid fa-bars" style="margin-right: 5px;"></i> All category</a></li>
+                <li><a href="#">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Menu item</a></li>
+                <li><a href="#">Help <i class="fa-solid fa-angle-down"></i></a></li>
+            </ul>
+            <div class="nav-settings">
+                <div>English, USD <i class="fa-solid fa-angle-down"></i></div>
+                <div>Ship to <img src="https://upload.wikimedia.org/wikipedia/en/b/ba/Flag_of_Germany.svg" width="20"
+                        style="vertical-align: middle;"> <i class="fa-solid fa-angle-down"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 20px;">
+        <!-- Breadcrumbs -->
+        <div style="font-size: 14px; color: #8B96A5; margin-bottom: 20px;">
+            Home <i class="fa-solid fa-angle-right" style="font-size: 12px; margin: 0 5px;"></i>
+            Clothings <i class="fa-solid fa-angle-right" style="font-size: 12px; margin: 0 5px;"></i>
+            Men's wear <i class="fa-solid fa-angle-right" style="font-size: 12px; margin: 0 5px;"></i>
+            Summer clothing
+        </div>
+
+        <div class="listing-wrapper">
+
+            <!-- SIDEBAR FILTERS -->
+            <aside class="sidebar">
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Category <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                    <ul class="filter-list">
+                        <li>Mobile accessory</li>
+                        <li>Electronics</li>
+                        <li>Smartphones</li>
+                        <li>Modern tech</li>
+                        <li style="color: #0d6efd;">See all</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Brands <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                    <label class="checkbox-label"><input type="checkbox" checked> Samsung</label>
+                    <label class="checkbox-label"><input type="checkbox" checked> Apple</label>
+                    <label class="checkbox-label"><input type="checkbox"> Huawei</label>
+                    <label class="checkbox-label"><input type="checkbox" checked> Pocco</label>
+                    <label class="checkbox-label"><input type="checkbox"> Lenovo</label>
+                    <div style="color: #0d6efd; font-size: 14px;">See all</div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Features <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                    <label class="checkbox-label"><input type="checkbox" checked> Metallic</label>
+                    <label class="checkbox-label"><input type="checkbox"> Plastic cover</label>
+                    <label class="checkbox-label"><input type="checkbox"> 8GB Ram</label>
+                    <label class="checkbox-label"><input type="checkbox"> Super power</label>
+                    <label class="checkbox-label"><input type="checkbox"> Large Memory</label>
+                    <div style="color: #0d6efd; font-size: 14px;">See all</div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Price range <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                    <input type="range" class="range-slider" min="0" max="1000">
+                    <div class="d-flex gap-10" style="margin-top: 10px; display: flex; gap: 10px;">
+                        <div style="flex: 1;">
+                            <label style="font-size: 12px;">Min</label>
+                            <input type="number" value="0"
+                                style="width: 100%; border: 1px solid #dee2e6; border-radius: 4px; padding: 5px;">
+                        </div>
+                        <div style="flex: 1;">
+                            <label style="font-size: 12px;">Max</label>
+                            <input type="number" value="1000"
+                                style="width: 100%; border: 1px solid #dee2e6; border-radius: 4px; padding: 5px;">
+                        </div>
+                    </div>
+                    <button
+                        style="width: 100%; margin-top: 10px; border: 1px solid #dee2e6; background: white; padding: 5px; border-radius: 6px; color: #0d6efd; cursor: pointer;">Apply</button>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Condition <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                    <label class="radio-label"><input type="radio" name="cond" checked> Any</label>
+                    <label class="radio-label"><input type="radio" name="cond"> Refurbished</label>
+                    <label class="radio-label"><input type="radio" name="cond"> Brand new</label>
+                    <label class="radio-label"><input type="radio" name="cond"> Old items</label>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Ratings <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                    <label class="checkbox-label"><input type="checkbox" checked> <span
+                            style="color: #ff9017;">⭐⭐⭐⭐⭐</span></label>
+                    <label class="checkbox-label"><input type="checkbox" checked> <span
+                            style="color: #ff9017;">⭐⭐⭐⭐☆</span></label>
+                    <label class="checkbox-label"><input type="checkbox" checked> <span
+                            style="color: #ff9017;">⭐⭐⭐☆☆</span></label>
+                    <label class="checkbox-label"><input type="checkbox" checked> <span
+                            style="color: #ff9017;">⭐⭐☆☆☆</span></label>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        Manufacturer <i class="fa-solid fa-angle-up"></i>
+                    </div>
+                </div>
+
+            </aside>
+
+            <!-- CONTENT -->
+            <main class="content">
+
+                <!-- List Header -->
+                <div class="listing-header">
+                    <div class="total-items">12,911 items in <strong>Mobile accessory</strong></div>
+
+                    <div class="header-controls">
+                        <label class="checkbox-label" style="margin-bottom: 0;">
+                            <input type="checkbox"> Verified only
+                        </label>
+                        <select style="border: 1px solid #DEE2E7; padding: 5px; border-radius: 6px;">
+                            <option>Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                        <div class="view-toggle">
+                            <button class="view-btn active"><i class="fa-solid fa-border-all"></i></button>
+                            <a href="web-listview.html" class="view-btn"><i class="fa-solid fa-list"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Filter Chips -->
+                <div style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">
+                    <div
+                        style="background: white; border: 1px solid #dee2e6; padding: 5px 10px; border-radius: 20px; font-size: 14px; display: flex; align-items: center; gap: 5px; color: #505050;">
+                        Samsung <i class="fa-solid fa-xmark" style="color: #999; cursor: pointer;"></i>
+                    </div>
+                    <div
+                        style="background: white; border: 1px solid #dee2e6; padding: 5px 10px; border-radius: 20px; font-size: 14px; display: flex; align-items: center; gap: 5px; color: #505050;">
+                        Apple <i class="fa-solid fa-xmark" style="color: #999; cursor: pointer;"></i>
+                    </div>
+                    <div
+                        style="background: white; border: 1px solid #dee2e6; padding: 5px 10px; border-radius: 20px; font-size: 14px; display: flex; align-items: center; gap: 5px; color: #505050;">
+                        Poco <i class="fa-solid fa-xmark" style="color: #999; cursor: pointer;"></i>
+                    </div>
+                    <div
+                        style="background: white; border: 1px solid #dee2e6; padding: 5px 10px; border-radius: 20px; font-size: 14px; display: flex; align-items: center; gap: 5px; color: #505050;">
+                        Metallic <i class="fa-solid fa-xmark" style="color: #999; cursor: pointer;"></i>
+                    </div>
+                    <div
+                        style="background: white; border: 1px solid #dee2e6; padding: 5px 10px; border-radius: 20px; font-size: 14px; display: flex; align-items: center; gap: 5px; color: #505050;">
+                        4 star <i class="fa-solid fa-xmark" style="color: #999; cursor: pointer;"></i>
+                    </div>
+                    <div
+                        style="background: white; border: 1px solid #dee2e6; padding: 5px 10px; border-radius: 20px; font-size: 14px; display: flex; align-items: center; gap: 5px; color: #505050;">
+                        3 star <i class="fa-solid fa-xmark" style="color: #999; cursor: pointer;"></i>
+                    </div>
+                    <div
+                        style="color: #0d6efd; font-size: 14px; align-self: center; cursor: pointer; margin-left: 10px;">
+                        Clear all filter
+                    </div>
+                </div>
+
+                <!-- PRODUCTS GRID (Grid View) -->
+                <div class="product-grid">
+
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 23.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                    <span class="old-price">$1128.00</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 29.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                    <span class="old-price">$1128.00</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">5.9</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/6.png" alt="Product" style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 86.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                    <span class="old-price">$1128.00</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 23.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                    <span class="old-price">$1128.00</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/8.png" alt="Product" style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 29.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                    <span class="old-price">$1128.00</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 23.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                    <span class="old-price">$1128.00</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="product-img-wrapper"
+                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
+                            <img src="assets/Image/tech/image 23.png" alt="Product"
+                                style="max-width: 100%; max-height: 100%;">
+                        </div>
+                        <div class="product-info" style="padding: 15px;">
+                            <div class="product-price-row">
+                                <div>
+                                    <span class="price">$99.50</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
+                            </div>
+                            <span class="product-title"
+                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
+                                - Black</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pagination -->
+                <div style="display: flex; justify-content: flex-end; margin-top: 30px; gap: 5px;">
+                    <div
+                        style="border: 1px solid #dee2e6; background: white; width: auto; padding: 0 10px; height: 40px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 4px; color: #1C1C1C; cursor: pointer; gap: 5px;">
+                        Show 10 <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                    <div
+                        style="border: 1px solid #dee2e6; background: white; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #8B96A5; cursor: pointer;">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </div>
+                    <div
+                        style="border: 1px solid #dee2e6; background: #EFF2F4; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #1C1C1C; cursor: pointer;">
+                        1</div>
+                    <div
+                        style="border: 1px solid #dee2e6; background: white; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #1C1C1C; cursor: pointer;">
+                        2</div>
+                    <div
+                        style="border: 1px solid #dee2e6; background: white; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #1C1C1C; cursor: pointer;">
+                        3</div>
+                    <div
+                        style="border: 1px solid #dee2e6; background: white; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #1C1C1C; cursor: pointer;">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+
+        <!-- Newsletter Block -->
+        <div style="background: #EFF2F4; padding: 40px; text-align: center; margin-top: 50px; border-radius: 8px;">
+            <h3 style="margin-bottom: 5px;">Subscribe on our newsletter</h3>
+            <p style="color: #606060; margin-bottom: 20px;">Get daily news on upcoming offers from many suppliers all
+                over the
+                world</p>
+            <div style="display: inline-flex; gap: 10px;">
+                <div
+                    style="background: white; border: 1px solid #dee2e6; padding: 10px; border-radius: 6px; display: flex; align-items: center; width: 300px;">
+                    <i class="fa-regular fa-envelope" style="color: #8B96A5; margin-right: 10px;"></i>
+                    <input type="email" placeholder="Email" style="border: none; outline: none; flex: 1;">
+                </div>
+                <button class="btn btn-primary" style="border-radius: 6px;">Subscribe</button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="web-main.html" class="logo" style="margin-bottom: 15px; display: inline-block;">
+                        <div style="background: #0d6efd; color: white; padding: 4px 8px; border-radius: 6px;">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        Brand
+                    </a>
+                    <p style="color: #505050; font-size: 14px; line-height: 1.6;">
+                        Best information about the company gies here but now lorem ipsum is
+                    </p>
+                    <div style="margin-top: 15px; display: flex; gap: 10px;">
+                        <i class="fa-brands fa-facebook" style="color: #bdc4cc; font-size: 20px;"></i>
+                        <i class="fa-brands fa-twitter" style="color: #bdc4cc; font-size: 20px;"></i>
+                        <i class="fa-brands fa-linkedin" style="color: #bdc4cc; font-size: 20px;"></i>
+                        <i class="fa-brands fa-instagram" style="color: #bdc4cc; font-size: 20px;"></i>
+                        <i class="fa-brands fa-youtube" style="color: #bdc4cc; font-size: 20px;"></i>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>About</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Find store</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Blogs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Partnership</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Find store</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Blogs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Information</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Money Refund</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>For users</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Login</a></li>
+                        <li><a href="#">Register</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">My Orders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Get app</h5>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <div
+                            style="background: black; color: white; padding: 8px 12px; border-radius: 5px; display: flex; align-items: center; gap: 10px; width: 140px; cursor: pointer;">
+                            <i class="fa-brands fa-apple" style="font-size: 24px;"></i>
+                            <div style="line-height: 1.2;">
+                                <div style="font-size: 10px;">Download on the</div>
+                                <div style="font-weight: 600;">App Store</div>
+                            </div>
+                        </div>
+                        <div
+                            style="background: black; color: white; padding: 8px 12px; border-radius: 5px; display: flex; align-items: center; gap: 10px; width: 140px; cursor: pointer;">
+                            <i class="fa-brands fa-google-play" style="font-size: 20px;"></i>
+                            <div style="line-height: 1.2;">
+                                <div style="font-size: 10px;">Get it on</div>
+                                <div style="font-weight: 600;">Google Play</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex justify-content-between">
+                <div style="color: #606060; font-size: 14px;">© 2023 Ecommerce.</div>
+                <div style="display: flex; align-items: center; gap: 5px;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg" alt="USA"
+                        width="20">
+                    <span>English</span>
+                    <i class="fa-solid fa-angle-up"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

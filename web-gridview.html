@@ -129,16 +129,16 @@
                     <div class="d-flex gap-10" style="margin-top: 10px; display: flex; gap: 10px;">
                         <div style="flex: 1;">
                             <label style="font-size: 12px;">Min</label>
-                            <input type="number" value="0"
+                            <input type="number" value="0" id="min-price"
                                 style="width: 100%; border: 1px solid #dee2e6; border-radius: 4px; padding: 5px;">
                         </div>
                         <div style="flex: 1;">
                             <label style="font-size: 12px;">Max</label>
-                            <input type="number" value="1000"
+                            <input type="number" value="1000" id="max-price"
                                 style="width: 100%; border: 1px solid #dee2e6; border-radius: 4px; padding: 5px;">
                         </div>
                     </div>
-                    <button
+                    <button id="apply-btn"
                         style="width: 100%; margin-top: 10px; border: 1px solid #dee2e6; background: white; padding: 5px; border-radius: 6px; color: #0d6efd; cursor: pointer;">Apply</button>
                 </div>
 
@@ -192,7 +192,7 @@
                         </select>
                         <div class="view-toggle">
                             <button class="view-btn active"><i class="fa-solid fa-border-all"></i></button>
-                            <a href="web-listview.html" class="view-btn"><i class="fa-solid fa-list"></i></a>
+                            <button class="view-btn"><i class="fa-solid fa-list"></i></button>
                         </div>
                     </div>
                 </div>
@@ -231,236 +231,7 @@
 
                 <!-- PRODUCTS GRID (Grid View) -->
                 <div class="product-grid">
-
-                    <!-- Product 1 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 23.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                    <span class="old-price">$1128.00</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 2 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 29.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                    <span class="old-price">$1128.00</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">5.9</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 3 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/6.png" alt="Product" style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 4 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 86.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                    <span class="old-price">$1128.00</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 5 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 23.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                    <span class="old-price">$1128.00</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 6 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/8.png" alt="Product" style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 7 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 29.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                    <span class="old-price">$1128.00</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 8 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 23.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                    <span class="old-price">$1128.00</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 9 -->
-                    <div class="product-card">
-                        <button class="fav-btn" style="position: absolute; right: 10px; top: 10px; z-index: 2;">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                        <div class="product-img-wrapper"
-                            style="height: 200px; padding: 20px; border-bottom: 1px solid #EFF2F4; display: flex; justify-content: center; align-items: center;">
-                            <img src="assets/Image/tech/image 23.png" alt="Product"
-                                style="max-width: 100%; max-height: 100%;">
-                        </div>
-                        <div class="product-info" style="padding: 15px;">
-                            <div class="product-price-row">
-                                <div>
-                                    <span class="price">$99.50</span>
-                                </div>
-                            </div>
-                            <div class="product-rating">
-                                <span style="color: #ff9017;">⭐⭐⭐⭐⭐</span> <span style="color: #8B96A5;">7.5</span>
-                            </div>
-                            <span class="product-title"
-                                style="color: #606060; font-weight: 400; line-height: 1.5;">GoPro HERO6 4K Action Camera
-                                - Black</span>
-                        </div>
-                    </div>
-
+                    <!-- Products will be rendered by JS -->
                 </div>
 
                 <!-- Pagination -->
@@ -604,6 +375,7 @@
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
 
 </html>
